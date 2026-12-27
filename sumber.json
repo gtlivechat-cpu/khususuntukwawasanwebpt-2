@@ -295,6 +295,111 @@
           "https://harfbuzz.github.io/"
         ]
       ]
+    },
+    {
+      "id": [
+        46861,
+        48340
+      ],
+      "sources": [
+        [
+          "Tobias et al., AVONET, AVONET1 BirdLife v7 (2022)",
+          "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "Gill, F., D. Donsker & P. Rasmussen (eds.), IOC World Bird List 15.2, Multilingual names",
+          "https://worldbirdnames.org/Multiling%20IOC%2015.2.xlsx",
+          "https://creativecommons.org/licenses/by/3.0/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        48341,
+        48590
+      ],
+      "sources": [
+        [
+          "Lensfun contributors, lens and camera database, revision 4305b30012fc9fff7fe167dafd140116837be698",
+          "https://github.com/lensfun/lensfun/tree/4305b30012fc9fff7fe167dafd140116837be698/data",
+          "https://creativecommons.org/licenses/by-sa/3.0/",
+          "CC BY-SA 3.0. Extracts, adapted data and derived profile calculations available under the same licence."
+        ],
+        [
+          "RawSpeed contributors, cameras.xml, revision e45d1091f5ed56d8a1485a29d49cc5300af1cfe6",
+          "https://github.com/darktable-org/rawspeed/blob/e45d1091f5ed56d8a1485a29d49cc5300af1cfe6/data/cameras.xml",
+          "https://creativecommons.org/licenses/by-sa/3.0/",
+          "CC BY-SA 3.0. The camera profile data have been selected, combined and adapted under the same licence."
+        ]
+      ]
+    },
+    {
+      "id": [
+        48591,
+        48814
+      ],
+      "sources": [
+        [
+          "Eclipse Predictions by Fred Espenak (NASA's GSFC)",
+          "https://eclipse.gsfc.nasa.gov/SEcat5/SE2001-2100.html",
+          "https://eclipse.gsfc.nasa.gov/SEcat5/SE1901-2000.html",
+          "https://eclipse.gsfc.nasa.gov/SEcat5/SE2101-2200.html"
+        ],
+        [
+          "Eclipse Predictions by Fred Espenak and Jean Meeus (NASA's GSFC)",
+          "https://eclipse.gsfc.nasa.gov/SEcat5/SEcatkey.html",
+          "https://eclipse.gsfc.nasa.gov/SEsaros/SEsaros.html"
+        ],
+        [
+          "NASA, Solar Eclipse Safety",
+          "https://science.nasa.gov/eclipses/safety/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        48815,
+        49160
+      ],
+      "sources": [
+        [
+          "David Nash, Astronexus, HYG v4.1",
+          "https://github.com/astronexus/HYG-Database/tree/main/hyg",
+          "https://creativecommons.org/licenses/by-sa/4.0/",
+          "CC BY-SA 4.0. Selected stellar data, adapted profiles and derived comparisons distributed under the same licence."
+        ]
+      ]
+    },
+    {
+      "id": [
+        49161,
+        49510
+      ],
+      "sources": [
+        [
+          "Messager, M.L., Lehner, B., Grill, G., Nedeva, I., Schmitt, O. (2016). Estimating the volume and age of water stored in global lakes using a geo-statistical approach. Nature Communications 7, 13603. doi: 10.1038/ncomms13603. HydroLAKES v1.0 © the authors, 2016.",
+          "https://www.hydrosheds.org/products/hydrolakes",
+          "https://doi.org/10.1038/ncomms13603",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        49511,
+        49860
+      ],
+      "sources": [
+        [
+          "Global Volcanism Program, 2026. Volcanoes of the World (v. 5.4.2, 23 Dec 2026). Distributed by Smithsonian Institution, compiled by Venzke, E.",
+          "https://doi.org/10.5479/si.GVP.VOTW5-2026.5.4",
+          "https://volcano.si.edu/database/list_volcano_holocene_excel.cfm",
+          "https://volcano.si.edu/database/webservices.cfm",
+          "Smithsonian_VOTW_Holocene_Eruptions. Selected confirmed eruption starts, 1001–2025.",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ]
+      ]
     }
   ]
 }
