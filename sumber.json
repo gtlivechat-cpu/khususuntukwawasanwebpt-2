@@ -303,13 +303,13 @@
       ],
       "sources": [
         [
-          "Tobias et al., AVONET, AVONET1 BirdLife v7 (2022)",
-          "https://doi.org/10.6084/m9.figshare.16586228.v7",
+          "Tobias et al., AVONET, AVONET1 BirdLife v7 (2022). DOI 10.6084/m9.figshare.16586228.v7",
+          "https://api.figshare.com/v2/articles/16586228/versions/7",
+          "https://api.datacite.org/dois/10.6084/m9.figshare.16586228.v7",
           "https://creativecommons.org/licenses/by/4.0/"
         ],
         [
-          "Gill, F., D. Donsker & P. Rasmussen (eds.), IOC World Bird List 15.2, Multilingual names",
-          "https://worldbirdnames.org/Multiling%20IOC%2015.2.xlsx",
+          "Gill, F., D. Donsker & P. Rasmussen (eds.), IOC World Bird List 15.2 (2026), Multiling IOC 15.2.xlsx. DOI 10.14344/IOC.ML.15.2",
           "https://creativecommons.org/licenses/by/3.0/"
         ]
       ]
@@ -380,7 +380,7 @@
         [
           "Messager, M.L., Lehner, B., Grill, G., Nedeva, I., Schmitt, O. (2016). Estimating the volume and age of water stored in global lakes using a geo-statistical approach. Nature Communications 7, 13603. doi: 10.1038/ncomms13603. HydroLAKES v1.0 © the authors, 2016.",
           "https://www.hydrosheds.org/products/hydrolakes",
-          "https://doi.org/10.1038/ncomms13603",
+          "https://api.crossref.org/works/10.1038/ncomms13603",
           "https://creativecommons.org/licenses/by/4.0/"
         ]
       ]
@@ -392,12 +392,44 @@
       ],
       "sources": [
         [
-          "Global Volcanism Program, 2026. Volcanoes of the World (v. 5.4.2, 23 Dec 2026). Distributed by Smithsonian Institution, compiled by Venzke, E.",
-          "https://doi.org/10.5479/si.GVP.VOTW5-2026.5.4",
+          "Global Volcanism Program, 2026. Volcanoes of the World (v. 5.4.2, 23 Dec 2026). Distributed by Smithsonian Institution, compiled by Venzke, E. DOI 10.5479/si.GVP.VOTW5-2026.5.4",
+          "https://volcano.si.edu/gvp_cite.cfm",
           "https://volcano.si.edu/database/list_volcano_holocene_excel.cfm",
           "https://volcano.si.edu/database/webservices.cfm",
           "Smithsonian_VOTW_Holocene_Eruptions. Selected confirmed eruption starts, 1001–2025.",
           "https://creativecommons.org/publicdomain/zero/1.0/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        49861,
+        50000
+      ],
+      "sources": [
+        [
+          "BIPM, The International System of Units (SI), 9th edition",
+          "https://www.bipm.org/en/publications/si-brochure"
+        ],
+        [
+          "NIST, SI Units – Mass",
+          "https://www.nist.gov/pml/owm/si-units-mass"
+        ],
+        [
+          "NIST, SI Units – Length",
+          "https://www.nist.gov/pml/owm/si-units-length"
+        ],
+        [
+          "NIST, SI Units – Volume",
+          "https://www.nist.gov/pml/owm/si-units-volume"
+        ],
+        [
+          "NIST, SI Units – Time",
+          "https://www.nist.gov/pml/owm/si-units-time"
+        ],
+        [
+          "NIST, Prefixes for binary multiples",
+          "https://physics.nist.gov/cuu/Units/binary.html"
         ]
       ]
     }
