@@ -1,0 +1,184 @@
+{
+  "volume": 2,
+  "date": "2026-12-27",
+  "info": {
+    "id": "Seleksi, perhitungan dan adaptasi lima bahasa. Sumber setiap artikel tercantum dalam bagian metode. Format paket berupa JSON berisi data zlib dalam Base64.",
+    "en": "Selection, calculations and adaptation in five languages. Each article cites its sources in the methods section. The packages are JSON containing Base64-encoded zlib data.",
+    "ms": "Pemilihan, pengiraan dan penyesuaian lima bahasa. Setiap rencana menyatakan sumber dalam bahagian kaedah. Pakej JSON mengandungi data zlib dalam Base64.",
+    "fr": "Sélection, calculs et adaptation en cinq langues. Chaque article cite ses sources dans la partie méthode. Les fichiers JSON contiennent des données zlib encodées en Base64.",
+    "es": "Selección, cálculos y adaptación en cinco idiomas. Las fuentes se citan en el apartado de método. Los paquetes JSON contienen datos zlib codificados en Base64."
+  },
+  "records": [
+    {
+      "id": [
+        25001,
+        26000
+      ],
+      "sources": [
+        [
+          "US Geological Survey, ANSS Comprehensive Earthquake Catalog (ComCat). doi:10.5066/F7MS3QZH",
+          "https://earthquake.usgs.gov/data/comcat/"
+        ],
+        [
+          "GeoNames, geographical database, cities1000 / cities15000",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "IANA Time Zone Database",
+          "https://www.iana.org/time-zones"
+        ]
+      ]
+    },
+    {
+      "id": [
+        26001,
+        30250
+      ],
+      "sources": [
+        [
+          "NASA Exoplanet Archive, Planetary Systems Composite Parameters. Christiansen et al. (2025), doi:10.3847/PSJ/ade3c2.",
+          "https://exoplanetarchive.ipac.caltech.edu/",
+          "This research has made use of the NASA Exoplanet Archive, which is operated by the California Institute of Technology, under contract with the National Aeronautics and Space Administration under the Exoplanet Exploration Program."
+        ]
+      ]
+    },
+    {
+      "id": [
+        30251,
+        33250
+      ],
+      "sources": [
+        [
+          "Openfootball, football.json, d2e7f3a",
+          "https://github.com/openfootball/football.json",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        33251,
+        36250
+      ],
+      "sources": [
+        [
+          "Mart Jürisoo, International football results",
+          "https://github.com/martj42/international_results",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        36251,
+        38250
+      ],
+      "sources": [
+        [
+          "Cricsheet. Contains information from Cricsheet, made available here under the Open Data Commons Attribution License (ODC-By) v1.0.",
+          "https://cricsheet.org/",
+          "https://opendatacommons.org/licenses/by/1-0/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        38251,
+        40750
+      ],
+      "sources": [
+        [
+          "Natural Resources Canada, Fuel consumption ratings. Contains information licensed under the Open Government Licence – Canada.",
+          "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64",
+          "https://open.canada.ca/en/open-government-licence-canada"
+        ]
+      ]
+    },
+    {
+      "id": [
+        40751,
+        41095
+      ],
+      "sources": [
+        [
+          "Natural Resources Canada, Fuel consumption ratings. Contains information licensed under the Open Government Licence – Canada.",
+          "https://open.canada.ca/data/en/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64",
+          "https://open.canada.ca/en/open-government-licence-canada"
+        ]
+      ]
+    },
+    {
+      "id": [
+        41096,
+        42095
+      ],
+      "sources": [
+        [
+          "ENERGY STAR, qbg3-d468",
+          "https://data.energystar.gov/resource/qbg3-d468.json"
+        ]
+      ]
+    },
+    {
+      "id": [
+        42096,
+        42845
+      ],
+      "sources": [
+        [
+          "ENERGY STAR, p5st-her9",
+          "https://data.energystar.gov/resource/p5st-her9.json"
+        ]
+      ]
+    },
+    {
+      "id": [
+        42846,
+        43595
+      ],
+      "sources": [
+        [
+          "ENERGY STAR, rxdj-2c88",
+          "https://data.energystar.gov/resource/rxdj-2c88.json"
+        ]
+      ]
+    },
+    {
+      "id": [
+        43596,
+        43670
+      ],
+      "sources": [
+        [
+          "ENERGY STAR, pd96-rr3d",
+          "https://data.energystar.gov/resource/pd96-rr3d.json"
+        ]
+      ]
+    },
+    {
+      "id": [
+        43671,
+        43710
+      ],
+      "sources": [
+        [
+          "ENERGY STAR, bghd-e2wd",
+          "https://data.energystar.gov/resource/bghd-e2wd.json"
+        ]
+      ]
+    },
+    {
+      "id": [
+        43711,
+        43860
+      ],
+      "sources": [
+        [
+          "ENERGY STAR, 5xn2-dv4h",
+          "https://data.energystar.gov/resource/5xn2-dv4h.json"
+        ]
+      ]
+    }
+  ]
+}
