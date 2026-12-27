@@ -179,6 +179,122 @@
           "https://data.energystar.gov/resource/5xn2-dv4h.json"
         ]
       ]
+    },
+    {
+      "id": [
+        43861,
+        43990
+      ],
+      "sources": [
+        [
+          "ENERGY STAR, gaa3-swy6",
+          "https://data.energystar.gov/resource/gaa3-swy6.json"
+        ]
+      ]
+    },
+    {
+      "id": [
+        43991,
+        44027
+      ],
+      "sources": [
+        [
+          "ENERGY STAR, t9u7-4d2j",
+          "https://data.energystar.gov/resource/t9u7-4d2j.json"
+        ]
+      ]
+    },
+    {
+      "id": [
+        44028,
+        44070
+      ],
+      "sources": [
+        [
+          "ENERGY STAR, q8py-6w3f",
+          "https://data.energystar.gov/resource/q8py-6w3f.json"
+        ]
+      ]
+    },
+    {
+      "id": [
+        44071,
+        44459
+      ],
+      "sources": [
+        [
+          "USDA Agricultural Research Service, FoodData Central, Standard Reference Legacy, April 2018",
+          "https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip",
+          "https://fdc.nal.usda.gov/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        44460,
+        44598
+      ],
+      "sources": [
+        [
+          "W3C CSS Color Module Level 4",
+          "https://www.w3.org/TR/css-color-4/"
+        ],
+        [
+          "W3C WCAG 2.2",
+          "https://www.w3.org/TR/WCAG22/",
+          "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html"
+        ]
+      ]
+    },
+    {
+      "id": [
+        44599,
+        44659
+      ],
+      "sources": [
+        [
+          "Markus Kuhn, University of Cambridge, International Standard Paper Sizes",
+          "https://www.cl.cam.ac.uk/~mgk25/iso-paper.html"
+        ],
+        [
+          "W3C CSS Paged Media Module Level 3",
+          "https://www.w3.org/TR/css-page-3/"
+        ],
+        [
+          "W3C CSS Values and Units Module Level 3",
+          "https://www.w3.org/TR/css-values-3/#absolute-lengths"
+        ]
+      ]
+    },
+    {
+      "id": [
+        44660,
+        45459
+      ],
+      "sources": [
+        [
+          "Lensfun contributors, lens and camera database, revision 4305b30012fc9fff7fe167dafd140116837be698",
+          "https://github.com/lensfun/lensfun/tree/4305b30012fc9fff7fe167dafd140116837be698/data",
+          "https://creativecommons.org/licenses/by-sa/3.0/",
+          "CC BY-SA 3.0. Extracts, adapted data and derived profile calculations available under the same licence."
+        ]
+      ]
+    },
+    {
+      "id": [
+        45460,
+        46860
+      ],
+      "sources": [
+        [
+          "Google Fonts, open typefaces in the ofl directory, revision d50d12f162efc7bde4ce60f64b03949c56c9f317",
+          "https://github.com/google/fonts/tree/d50d12f162efc7bde4ce60f64b03949c56c9f317/ofl"
+        ],
+        [
+          "HarfBuzz 15.0.0",
+          "https://harfbuzz.github.io/"
+        ]
+      ]
     }
   ]
 }
