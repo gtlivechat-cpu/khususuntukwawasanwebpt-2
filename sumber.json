@@ -1,6 +1,6 @@
 {
   "volume": 2,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "info": {
     "id": "Seleksi, perhitungan dan adaptasi lima bahasa. Sumber setiap artikel tercantum dalam bagian metode. Format paket berupa JSON berisi data zlib dalam Base64.",
     "en": "Selection, calculations and adaptation in five languages. Each article cites its sources in the methods section. The packages are JSON containing Base64-encoded zlib data.",
@@ -430,6 +430,20 @@
         [
           "NIST, Prefixes for binary multiples",
           "https://physics.nist.gov/cuu/Units/binary.html"
+        ]
+      ]
+    },
+    {
+      "id": [
+        75001,
+        77000
+      ],
+      "sources": [
+        [
+          "David Nash, Astronexus, HYG v4.1",
+          "https://github.com/astronexus/HYG-Database/tree/main/hyg",
+          "https://creativecommons.org/licenses/by-sa/4.0/",
+          "CC BY-SA 4.0. Selected stellar data, adapted profiles and derived comparisons distributed under the same licence."
         ]
       ]
     }
