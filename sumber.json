@@ -610,6 +610,45 @@
           "https://www.iana.org/time-zones"
         ]
       ]
+    },
+    {
+      "id": [
+        80001,
+        81000
+      ],
+      "sources": [
+        [
+          "City of Toronto, Bike Share Toronto Ridership Data, April–October 2025. Contains information licensed under the Open Government Licence – Toronto. Monthly counts, filters and comparisons by the editors.",
+          "https://open.toronto.ca/dataset/bike-share-toronto-ridership-data/",
+          "https://www.toronto.ca/city-government/data-research-maps/open-data/open-data-licence/"
+        ],
+        [
+          "© City Bike Finland via HSL, 2025, OD data for Helsinki and Espoo, April–October. Accessed 28 December 2026. Filtered and aggregated under CC BY 4.0.",
+          "https://www.hsl.fi/en/hsl/open-data",
+          "https://dev.hsl.fi/citybikes/od-trips-2025/od-trips-2025.zip",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        81001,
+        83000
+      ],
+      "sources": [
+        [
+          "RGI 7.0 Consortium, 2023. Randolph Glacier Inventory - A Dataset of Global Glacier Outlines, Version 7.0. Boulder, Colorado USA. NSIDC: National Snow and Ice Data Center. doi:10.5067/f6jmovy5navz. Online access: https://doi.org/10.5067/f6jmovy5navz. CC BY 4.0. Selection, name formatting and calculations by the editors.",
+          "https://doi.org/10.5067/f6jmovy5navz",
+          "https://creativecommons.org/licenses/by/4.0/",
+          "https://cluster.klima.uni-bremen.de/~oggm/rgi/RGI2000-v7.0-G-global-attributes.csv"
+        ],
+        [
+          "Maussion, F., Hock, R., Paul, F., Raup, B., Rastner, P., Zemp, M, Andreassen, L., Barr, I., Bolch, T., Kochtitzky, W., McNabb, R. and Tielidze, L: The Randolph Glacier Inventory version 7.0 User guide v1.0, 2023. doi:10.5281/zenodo.8362857.",
+          "https://doi.org/10.5281/zenodo.8362857",
+          "https://rgidata.org/user_guide/products/glacier_product.html",
+          "https://rgidata.org/user_guide/02_regions_definition.html"
+        ]
+      ]
     }
   ]
 }
