@@ -446,6 +446,170 @@
           "CC BY-SA 4.0. Selected stellar data, adapted profiles and derived comparisons distributed under the same licence."
         ]
       ]
+    },
+    {
+      "id": [
+        77001,
+        79000
+      ],
+      "sources": [
+        [
+          "European Commission, Eurostat. Source data for custom extracts of air passengers carried in 2024. Accessed 2026-12-28. Changes include route selection, monthly comparisons, aggregation and translation by the editors. CC BY 4.0.",
+          "https://ec.europa.eu/eurostat/cache/metadata/en/avia_pa_esms.htm",
+          "https://ec.europa.eu/eurostat/help/copyright-notice",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "OurAirports. Correspondence between ICAO and IATA location codes. Public domain.",
+          "https://ourairports.com/data/"
+        ],
+        [
+          "Eurostat, avia_par_at. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_at/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_be. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_be/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_bg. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_bg/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_ch. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_ch/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_cy. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_cy/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_de. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_de/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_dk. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_dk/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_ee. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_ee/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_el. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_el/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_es. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_es/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_fi. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_fi/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_fr. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_fr/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_hr. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_hr/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_hu. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_hu/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_ie. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_ie/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_is. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_is/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_it. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_it/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_lt. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_lt/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_lu. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_lu/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_lv. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_lv/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_mt. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_mt/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_nl. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_nl/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_no. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_no/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_pl. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_pl/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_pt. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_pt/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_ro. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_ro/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_se. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_se/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_si. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_si/default/table?lang=en"
+        ],
+        [
+          "Eurostat, avia_par_sk. Source of custom tables, retrieved 2026-12-28.",
+          "https://ec.europa.eu/eurostat/databrowser/view/avia_par_sk/default/table?lang=en"
+        ]
+      ]
+    },
+    {
+      "id": [
+        79001,
+        80000
+      ],
+      "sources": [
+        [
+          "US Naval Observatory. Definitions of sunset, civil and nautical twilight.",
+          "https://aa.usno.navy.mil/faq/RST_defs"
+        ],
+        [
+          "NASA JPL Solar System Dynamics. DE440s ephemeris for independent position checks.",
+          "https://ssd.jpl.nasa.gov/planets/eph_export.html"
+        ],
+        [
+          "Skyfield 1.55 and PyEphem 4.2.1. Geometric positions, crossings and independent checks.",
+          "https://rhodesmill.org/skyfield/positions.html",
+          "https://rhodesmill.org/pyephem/quick.html"
+        ],
+        [
+          "GeoNames allCountries, beach features BCH, CC BY 4.0. Selection and adaptation of names and map points for new calculations.",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "IANA Time Zone Database, 2026c.",
+          "https://www.iana.org/time-zones"
+        ]
+      ]
     }
   ]
 }
