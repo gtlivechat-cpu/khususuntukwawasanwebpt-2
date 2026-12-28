@@ -649,6 +649,40 @@
           "https://rgidata.org/user_guide/02_regions_definition.html"
         ]
       ]
+    },
+    {
+      "id": [
+        83001,
+        85250
+      ],
+      "sources": [
+        [
+          "Office of Rail and Road. Estimates of station usage, Great Britain, April 2025 to March 2026. Table 1410 (updated 11 December 2026) and Table 1415a. Contains public sector information licensed under the Open Government Licence v3.0. © Crown copyright 2026. Selection, calculations and comparisons by the editors.",
+          "https://dataportal.orr.gov.uk/statistics/usage/estimates-of-station-usage/",
+          "https://dataportal.orr.gov.uk/media/1909/table-1410-passenger-entries-and-exits-and-interchanges-by-station.csv",
+          "https://dataportal.orr.gov.uk/media/1908/table-1415-time-series-of-passenger-entries-and-exits-and-interchanges-by-station.ods",
+          "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        ],
+        [
+          "Office of Rail and Road, Estimates of station usage, 19 November 2026, Annex 1 and Quality and methodology report.",
+          "https://dataportal.orr.gov.uk/media/pwshvlbd/station-usage-2025-26-statistical-release.pdf",
+          "https://dataportal.orr.gov.uk/media/1917/station-usage-quality-and-methodology-report.pdf"
+        ]
+      ]
+    },
+    {
+      "id": [
+        85251,
+        86000
+      ],
+      "sources": [
+        [
+          "Raw data: data.sbb.ch — SBB Personenverkehr, Ein- und Aussteigende an Bahnhöfen, 2022–2025. Dataset modified 17 November 2026, historical snapshot accessed on 28 December 2026. Selection, calculations and commentary: PT Dincorp Inovasi Asia.",
+          "https://data.sbb.ch/explore/dataset/passagierfrequenz/information/",
+          "https://data.sbb.ch/api/explore/v2.1/catalog/datasets/passagierfrequenz/exports/csv",
+          "https://data.sbb.ch/page/licence"
+        ]
+      ]
     }
   ]
 }
