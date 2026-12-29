@@ -728,6 +728,75 @@
           "https://www.iana.org/time-zones"
         ]
       ]
+    },
+    {
+      "id": [
+        89001,
+        90500
+      ],
+      "sources": [
+        [
+          "California DG Statistics. PVUSA Test Conditions and system losses.",
+          "https://www.californiadgstats.ca.gov/faq/"
+        ],
+        [
+          "California Energy Commission. PV Module Listing Request Instructions, p. 8. Standard test conditions.",
+          "https://www.energy.ca.gov/media/3897"
+        ],
+        [
+          "California Energy Commission. Solar Equipment Lists, photovoltaic modules. Selected public ratings and dimensions.",
+          "https://www.energy.ca.gov/programs-and-topics/programs/solar-equipment-lists"
+        ],
+        [
+          "System Advisor Model, CEC Modules library 2026.7.3. Selected numerical specifications. Independent comparisons, energy scenarios and rectangular layouts.",
+          "https://github.com/NREL/SAM/blob/develop/deploy/libraries/CEC%20Modules.csv"
+        ],
+        [
+          "Sandia National Laboratories, PV Performance Modeling Collaborative. PVWatts point value model for crystalline silicon at irradiances above 125 W/m².",
+          "https://pvpmc.sandia.gov/modeling-guide/2-dc-module-iv/point-value-models/pvwatts/"
+        ],
+        [
+          "pvlib. PVWatts direct current model and temperature coefficient units.",
+          "https://pvlib-python.readthedocs.io/en/stable/reference/generated/pvlib.pvsystem.pvwatts_dc.html"
+        ]
+      ]
+    },
+    {
+      "id": [
+        90501,
+        92000
+      ],
+      "sources": [
+        [
+          "Mattia Verga, OpenNGC, database_files/NGC.csv and field guide. Selected, reformatted galaxy data and comparisons adapted under CC BY-SA 4.0. Credit to HyperLEDA, NED and SIMBAD as documented by OpenNGC.",
+          "https://github.com/mattiaverga/OpenNGC",
+          "https://creativecommons.org/licenses/by-sa/4.0/"
+        ],
+        [
+          "NASA Science. Shapes and types of galaxies. Hubble Messier catalog.",
+          "https://science.nasa.gov/universe/galaxies/types/",
+          "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/"
+        ],
+        [
+          "United States Naval Observatory. Primary lunar phases for 2027 and astronomical twilight.",
+          "https://aa.usno.navy.mil/api/moon/phases/year?year=2027",
+          "https://aa.usno.navy.mil/faq/RST_defs"
+        ],
+        [
+          "NASA JPL Solar System Dynamics. DE440s with Skyfield 1.55, apparent directions at zero elevation, refraction omitted. PyEphem cross-check.",
+          "https://ssd.jpl.nasa.gov/planets/eph_export.html",
+          "https://rhodesmill.org/skyfield/"
+        ],
+        [
+          "GeoNames, cities15000, CC BY 4.0. Adapted coordinates and zone labels.",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "IANA time zone database 2026c, local time projections.",
+          "https://www.iana.org/time-zones"
+        ]
+      ]
     }
   ]
 }
