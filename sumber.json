@@ -1150,6 +1150,332 @@
           "https://eclipse.aas.org/eye-safety"
         ]
       ]
+    },
+    {
+      "id": [
+        98001,
+        98100
+      ],
+      "sources": [
+        [
+          "Ziesler, P.S. 2026. Statistical Abstract: 2025. Science Report NPS/SR—2026/439. National Park Service, Fort Collins, Colorado. https://doi.org/10.36967/2318258. Definitions, Tables 4, 5 and 6, and endnotes. Selected figures and independent calculations.",
+          "https://doi.org/10.36967/2318258",
+          "https://irma.nps.gov/DataStore/DownloadFile/759491"
+        ],
+        [
+          "National Park Service, Visitor Use Statistics, reporting changes, annual data and reproduction information.",
+          "https://www.nps.gov/subjects/socialscience/visitor-use-statistics.htm",
+          "https://www.nps.gov/subjects/socialscience/visitor-use-statistics-dashboard.htm",
+          "https://www.nps.gov/aboutus/disclaimer.htm"
+        ],
+        [
+          "National Park Service. Park landscapes, visitor information and maps. Statistics refer to the reporting unit and its name in the 2025 abstract.",
+          "https://www.nps.gov/bith/learn/nature/index.htm",
+          "https://www.nps.gov/yose/index.htm",
+          "https://www.nps.gov/yell/index.htm",
+          "https://www.nps.gov/grca/index.htm",
+          "https://www.nps.gov/grsm/index.htm",
+          "https://www.nps.gov/zion/index.htm",
+          "https://www.nps.gov/crla/index.htm",
+          "https://www.nps.gov/havo/index.htm",
+          "https://www.nps.gov/blri/index.htm",
+          "https://www.nps.gov/goga/index.htm",
+          "https://www.nps.gov/gate/index.htm",
+          "https://www.nps.gov/guis/index.htm",
+          "https://www.nps.gov/lake/index.htm",
+          "https://www.nps.gov/romo/index.htm",
+          "https://www.nps.gov/acad/index.htm",
+          "https://www.nps.gov/dewa/index.htm",
+          "https://www.nps.gov/grte/index.htm",
+          "https://www.nps.gov/glca/index.htm",
+          "https://www.nps.gov/caco/index.htm",
+          "https://www.nps.gov/olym/index.htm",
+          "https://www.nps.gov/glac/index.htm",
+          "https://www.nps.gov/cuva/index.htm",
+          "https://www.nps.gov/jotr/index.htm",
+          "https://www.nps.gov/caha/index.htm",
+          "https://www.nps.gov/indu/index.htm",
+          "https://www.nps.gov/cana/index.htm",
+          "https://www.nps.gov/hosp/index.htm",
+          "https://www.nps.gov/pore/index.htm",
+          "https://www.nps.gov/asis/index.htm",
+          "https://www.nps.gov/bicy/index.htm",
+          "https://www.nps.gov/shen/index.htm",
+          "https://www.nps.gov/mora/index.htm",
+          "https://www.nps.gov/slbe/index.htm",
+          "https://www.nps.gov/arch/index.htm",
+          "https://www.nps.gov/buff/index.htm",
+          "https://www.nps.gov/care/index.htm",
+          "https://www.nps.gov/seki/index.htm",
+          "https://www.nps.gov/deva/index.htm",
+          "https://www.nps.gov/redw/index.htm",
+          "https://www.nps.gov/rola/index.htm",
+          "https://www.nps.gov/badl/index.htm",
+          "https://www.nps.gov/ozar/index.htm",
+          "https://www.nps.gov/lamr/index.htm",
+          "https://www.nps.gov/piro/index.htm",
+          "https://www.nps.gov/hale/index.htm",
+          "https://www.nps.gov/sagu/index.htm",
+          "https://www.nps.gov/cure/index.htm",
+          "https://www.nps.gov/cany/index.htm",
+          "https://www.nps.gov/ever/index.htm",
+          "https://www.nps.gov/biso/index.htm",
+          "https://www.nps.gov/whis/index.htm",
+          "https://www.nps.gov/glba/index.htm",
+          "https://www.nps.gov/cebr/index.htm",
+          "https://www.nps.gov/maca/index.htm",
+          "https://www.nps.gov/wica/index.htm",
+          "https://www.nps.gov/pais/index.htm",
+          "https://www.nps.gov/moja/index.htm",
+          "https://www.nps.gov/bibe/index.htm",
+          "https://www.nps.gov/dena/index.htm",
+          "https://www.nps.gov/calo/index.htm",
+          "https://www.nps.gov/lavo/index.htm",
+          "https://www.nps.gov/bisc/index.htm",
+          "https://www.nps.gov/colm/index.htm",
+          "https://www.nps.gov/viis/index.htm",
+          "https://www.nps.gov/meve/index.htm",
+          "https://www.nps.gov/grsa/index.htm",
+          "https://www.nps.gov/kefj/index.htm",
+          "https://www.nps.gov/cave/index.htm",
+          "https://www.nps.gov/pinn/index.htm",
+          "https://www.nps.gov/pefo/index.htm",
+          "https://www.nps.gov/dino/index.htm",
+          "https://www.nps.gov/fiis/index.htm",
+          "https://www.nps.gov/cong/index.htm",
+          "https://www.nps.gov/apis/index.htm",
+          "https://www.nps.gov/crmo/index.htm",
+          "https://www.nps.gov/obed/index.htm",
+          "https://www.nps.gov/blca/index.htm",
+          "https://www.nps.gov/band/index.htm",
+          "https://www.nps.gov/bica/index.htm",
+          "https://www.nps.gov/bith/index.htm",
+          "https://www.nps.gov/chis/index.htm",
+          "https://www.nps.gov/gari/index.htm",
+          "https://www.nps.gov/gumo/index.htm",
+          "https://www.nps.gov/voya/index.htm",
+          "https://www.nps.gov/grba/index.htm",
+          "https://www.nps.gov/labe/index.htm",
+          "https://www.nps.gov/wrst/index.htm",
+          "https://www.nps.gov/ciro/index.htm",
+          "https://www.nps.gov/drto/index.htm",
+          "https://www.nps.gov/vall/index.htm",
+          "https://www.nps.gov/chir/index.htm",
+          "https://www.nps.gov/nabr/index.htm",
+          "https://www.nps.gov/orca/index.htm",
+          "https://www.nps.gov/cuis/index.htm",
+          "https://www.nps.gov/noca/index.htm",
+          "https://www.nps.gov/lach/index.htm",
+          "https://www.nps.gov/katm/index.htm",
+          "https://www.nps.gov/isro/index.htm",
+          "https://www.nps.gov/lacl/index.htm",
+          "https://www.nps.gov/gaar/index.htm",
+          "https://www.nps.gov/kova/index.htm"
+        ]
+      ]
+    },
+    {
+      "id": [
+        98101,
+        98400
+      ],
+      "sources": [
+        [
+          "Public Health England, McCance and Widdowson’s The Composition of Foods integrated dataset, 2021. Worksheets 1.3 and 1.4. Selected food codes, translated names and independent comparisons.",
+          "https://www.gov.uk/government/publications/composition-of-foods-integrated-dataset-cofid",
+          "https://assets.publishing.service.gov.uk/media/60538b91e90e07527df82ae4/McCance_Widdowsons_Composition_of_Foods_Integrated_Dataset_2021..xlsx",
+          "https://assets.publishing.service.gov.uk/media/60538e66d3bf7f03249bac58/McCance_and_Widdowsons_Composition_of_Foods_integrated_dataset_2021.pdf"
+        ],
+        [
+          "Contains public sector information licensed under the Open Government Licence v3.0.",
+          "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        98401,
+        98600
+      ],
+      "sources": [
+        [
+          "The Metropolitan Museum of Art, Open Access, CC0. Public-domain collection metadata only. Object IDs and accession numbers in text. All dimensional models, comparisons and practice examples by the editors.",
+          "https://github.com/metmuseum/openaccess",
+          "https://www.metmuseum.org/art/collection",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ],
+        [
+          "UNSW Music Acoustics, School of Physics. Physical principles of instruments, oscillations in strings and air.",
+          "https://www.phys.unsw.edu.au/music/",
+          "https://www.phys.unsw.edu.au/jw/strings.html",
+          "https://www.phys.unsw.edu.au/jw/violintro.html",
+          "https://www.phys.unsw.edu.au/music/guitar/guitarintro.html",
+          "https://www.phys.unsw.edu.au/jw/fluteacoustics.html",
+          "https://www.phys.unsw.edu.au/jw/saxacoustics.html",
+          "https://www.phys.unsw.edu.au/jw/brassacoustics.html",
+          "https://www.phys.unsw.edu.au/jw/pipes.html",
+          "https://newt.phys.unsw.edu.au/jw/Helmholtz.html"
+        ],
+        [
+          "OpenStax University Physics Volume 1, §§16.6 and 17.2. Independent calculations of sound propagation and scale.",
+          "https://openstax.org/books/university-physics-volume-1/pages/16-6-standing-waves-and-resonance",
+          "https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound"
+        ],
+        [
+          "Instrument families and vibrations. Encyclopaedia Britannica, and D. Russell, Penn State Acoustics. References only.",
+          "https://www.britannica.com/art/idiophone",
+          "https://www.britannica.com/art/membranophone",
+          "https://www.britannica.com/art/chordophone",
+          "https://www.britannica.com/art/aerophone",
+          "https://www.acs.psu.edu/drussell/Demos/MembraneCircle/Circle.html"
+        ]
+      ]
+    },
+    {
+      "id": [
+        98601,
+        99100
+      ],
+      "sources": [
+        [
+          "NOAA Physical Sciences Laboratory. Monthly OISST v2.1, 1991–2020 averages, sst.mon.ltm.1991-2020.nc. Huang et al. (2021), doi:10.1175/JCLI-D-20-0166.1.",
+          "https://psl.noaa.gov/data/gridded/data.noaa.oisst.v2.highres.html",
+          "https://www.ncei.noaa.gov/products/optimum-interpolation-sst"
+        ],
+        [
+          "NOAA NCEI. World Ocean Atlas 2023, 1991–2020, decav91C0, quarter degree. Locarnini et al. (2024), Vol. 1, doi:10.25923/54bh-1613. Reagan et al. (2024), Vol. 2, doi:10.25923/70qt-9574.",
+          "https://www.ncei.noaa.gov/products/world-ocean-atlas",
+          "https://www.ncei.noaa.gov/data/oceans/woa/WOA23/DOCUMENTATION/WOA23_Product_Documentation.pdf"
+        ],
+        [
+          "NOAA National Ocean Service. The thermocline.",
+          "https://oceanservice.noaa.gov/facts/thermocline.html"
+        ],
+        [
+          "TEOS-10. Practical Salinity from conductivity, GSW SP from C, PSS-78.",
+          "https://www.teos-10.org/pubs/gsw/html/gsw_SP_from_C.html"
+        ],
+        [
+          "GeoNames allCountries, BAY. Place labels and coordinates selected under CC BY 4.0, independently matched with ocean data.",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "GeographicLib. Distances and initial bearings on the WGS84 ellipsoid.",
+          "https://geographiclib.sourceforge.io/html/python/geodesics.html"
+        ]
+      ]
+    },
+    {
+      "id": [
+        99101,
+        99200
+      ],
+      "sources": [
+        [
+          "Ecma International. ECMA-262, ECMAScript language specification. Original expressions and analysis by the editors.",
+          "https://tc39.es/ecma262/",
+          "https://tc39.es/ecma262/multipage/indexed-collections.html",
+          "https://tc39.es/ecma262/multipage/keyed-collections.html"
+        ],
+        [
+          "ECMA-262. Numbers, dates and text processing. ECMA-402 for locale-aware text.",
+          "https://tc39.es/ecma262/multipage/numbers-and-dates.html",
+          "https://tc39.es/ecma262/multipage/text-processing.html",
+          "https://tc39.es/ecma402/"
+        ],
+        [
+          "MDN browser-compat-data 8.1.14. CC0. Browser version and date information for the selected methods.",
+          "https://github.com/mdn/browser-compat-data",
+          "https://registry.npmjs.org/@mdn/browser-compat-data/8.1.14"
+        ],
+        [
+          "800 calls run on Linux in Node.js 24.22.3, Chromium 156.0.8078.79 and Playwright WebKit 26.5. Measurements concern return values and observable changes to examples, not speed.",
+          "https://nodejs.org/",
+          "https://playwright.dev/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        99201,
+        99500
+      ],
+      "sources": [
+        [
+          "European Central Bank. Euro foreign exchange reference rates, 2 January to 31 December 2025. The original time series are freely available from the ECB. For information only. Exclude transaction use.",
+          "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html",
+          "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.zip",
+          "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist.xml"
+        ],
+        [
+          "Changes by the editors include cross rates, reciprocals, historical illustrations, monthly means, indices and statistical comparisons. No quoted commercial rates.",
+          "https://www.ecb.europa.eu/services/disclaimer/html/index.en.html"
+        ],
+        [
+          "SIX. ISO 4217 currency codes. Localised names adapted from CLDR.",
+          "https://www.six-group.com/en/products-services/financial-information/data-standards.html",
+          "https://www.unicode.org/cldr/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        99501,
+        99650
+      ],
+      "sources": [
+        [
+          "US Environmental Protection Agency. ENERGY STAR Certified Electric Vehicle Supply Equipment – AC-Output. Dataset 5jwe-c8xm, retrieved 29 December 2026. Search by ENERGY STAR Unique ID. Editorial comparisons and hypothetical energy calculations.",
+          "https://data.energystar.gov/d/5jwe-c8xm",
+          "https://data.energystar.gov/api/views/5jwe-c8xm.json",
+          "https://data.energystar.gov/resource/5jwe-c8xm.csv"
+        ],
+        [
+          "ENERGY STAR. Version 1.2 EVSE Final Specification, section 1 on operating modes. Terms used for interpretation only.",
+          "https://www.energystar.gov/sites/default/files/ENERGY%20STAR%20Version%201.2%20EVSE%20Final%20Specification_0.pdf",
+          "https://www.energystar.gov/products/ev_chargers"
+        ],
+        [
+          "US Department of Energy. Alternative Fuels Data Center, electric vehicle charging infrastructure and charging time.",
+          "https://afdc.energy.gov/fuels/electricity-stations",
+          "https://afdc.energy.gov/vehicles/how-do-all-electric-cars-work"
+        ],
+        [
+          "NIST. Definition of the international foot. US Department of Energy. Definition of power factor.",
+          "https://www.nist.gov/pml/us-surveyfoot/revised-unit-conversion-factors",
+          "https://www.energy.gov/sites/default/files/2014/04/f15/mc60405.pdf"
+        ]
+      ]
+    },
+    {
+      "id": [
+        99651,
+        100000
+      ],
+      "sources": [
+        [
+          "US Environmental Protection Agency. ENERGY STAR Certified Light Fixtures – Downlights. Dataset ej6d-wb4c, accessed on 29 December 2026. Look up the two ENERGY STAR Unique IDs in each guide. Calculations, room models and comparisons by the editors.",
+          "https://data.energystar.gov/d/ej6d-wb4c",
+          "https://data.energystar.gov/api/views/ej6d-wb4c.json",
+          "https://data.energystar.gov/resource/ej6d-wb4c.csv"
+        ],
+        [
+          "ENERGY STAR. Product Specification for Downlights, version 1.0, scope and definitions.",
+          "https://www.energystar.gov/sites/default/files/Downlights%20V1.0%20Final%20Specification.pdf",
+          "https://www.energystar.gov/products/light_fixtures"
+        ],
+        [
+          "US Department of Energy. LED basics, colour, spectrum and useful life.",
+          "https://www.energy.gov/cmei/ssl/led-basics",
+          "https://www.energy.gov/cmei/ssl/color-and-spectrum"
+        ],
+        [
+          "NIST Guide to the SI, chapter 4 and appendix B.8. Illuminance, luminous flux, units and conversions.",
+          "https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes",
+          "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+        ]
+      ]
     }
   ]
 }
