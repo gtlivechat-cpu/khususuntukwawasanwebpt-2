@@ -970,6 +970,186 @@
           "https://geographiclib.sourceforge.io/html/python/geodesics.html"
         ]
       ]
+    },
+    {
+      "id": [
+        95001,
+        95500
+      ],
+      "sources": [
+        [
+          "Eclipse Predictions by Fred Espenak and Jean Meeus (NASA's GSFC)",
+          "https://eclipse.gsfc.nasa.gov/LEcat5/LE1801-1900.html",
+          "https://eclipse.gsfc.nasa.gov/LEcat5/LE1901-2000.html",
+          "https://eclipse.gsfc.nasa.gov/LEcat5/LE2001-2100.html",
+          "https://eclipse.gsfc.nasa.gov/LEcat5/LE2101-2200.html"
+        ],
+        [
+          "NASA GSFC, Key to Catalog of Lunar Eclipses, Saros and Delta T.",
+          "https://eclipse.gsfc.nasa.gov/LEcat5/LEcatkey.html",
+          "https://eclipse.gsfc.nasa.gov/LEsaros/LEsaroscat.html",
+          "https://eclipse.gsfc.nasa.gov/SEcat5/deltatpoly.html"
+        ],
+        [
+          "NASA Science, lunar eclipses and phases.",
+          "https://science.nasa.gov/moon/eclipses/",
+          "https://science.nasa.gov/moon/moon-phases/"
+        ],
+        [
+          "NASA JPL, DE440s and mean radius of the Moon. Skyfield 1.55, WGS84 and independent eclipse calculations.",
+          "https://ssd.jpl.nasa.gov/planets/eph_export.html",
+          "https://ssd.jpl.nasa.gov/sats/phys_par/",
+          "https://rhodesmill.org/skyfield/positions.html"
+        ],
+        [
+          "GeoNames, cities15000, CC BY 4.0. Selected names and positions used for simulations.",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        95501,
+        95700
+      ],
+      "sources": [
+        [
+          "Greater London Authority, London Public Realm Trees. Public Realm Tree List, November 2025 edition. Tree inventory collated by GiGL. Counts and measurements filtered and aggregated for comparison.",
+          "https://data.london.gov.uk/dataset/london-public-realm-trees-2r45m",
+          "https://data.london.gov.uk/download/2r45m/e62a6a1f-390d-4193-ae32-3aabd9846f36/Borough_tree_list_2025Nov.csv"
+        ],
+        [
+          "Contains public sector information licensed under the Open Government Licence v3.0.",
+          "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        95701,
+        95900
+      ],
+      "sources": [
+        [
+          "MDN browser-compat-data 8.1.14, CSS properties and browser releases. CC0. Dates and support entries selected as described in each article.",
+          "https://github.com/mdn/browser-compat-data",
+          "https://registry.npmjs.org/@mdn/browser-compat-data/8.1.14"
+        ],
+        [
+          "MDN data 2.39.0, CSS property classification and inheritance, CC0.",
+          "https://github.com/mdn/data",
+          "https://registry.npmjs.org/mdn-data/2.39.0"
+        ],
+        [
+          "CSS Object Model, element geometry, CSS conditions and cascade.",
+          "https://www.w3.org/TR/cssom-1/",
+          "https://www.w3.org/TR/cssom-view-1/",
+          "https://www.w3.org/TR/css-cascade-5/",
+          "https://www.w3.org/TR/css-conditional-3/"
+        ],
+        [
+          "W3C, CSS specifications, values and units. Original tests of three declarations per property in Chromium 156 and Playwright WebKit 26.5 on Linux.",
+          "https://www.w3.org/TR/css-2024/",
+          "https://www.w3.org/TR/css-values-4/",
+          "https://www.w3.org/Style/CSS/all-properties.en.html"
+        ]
+      ]
+    },
+    {
+      "id": [
+        95901,
+        96900
+      ],
+      "sources": [
+        [
+          "Gahtan, J., K. R. Knapp, C. J. Schreck, H. J. Diamond, J. P. Kossin, M. C. Kruk, 2024. International Best Track Archive for Climate Stewardship (IBTrACS) Project, Version 4r01. NOAA National Centers for Environmental Information. doi:10.25921/82ty-9e16. Since 1980 main tracks, selected 72 h windows between 1988 and 2024. Accessed 29 December 2026. Derived track calculations.",
+          "https://www.ncei.noaa.gov/products/international-best-track-archive",
+          "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.since1980.list.v04r01.csv",
+          "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/netcdf/IBTrACS.since1980.v04r01.nc"
+        ],
+        [
+          "Knapp, K. R., M. C. Kruk, D. H. Levinson, H. J. Diamond and C. J. Neumann, 2010. The International Best Track Archive for Climate Stewardship (IBTrACS). Unifying tropical cyclone best track data. Bulletin of the American Meteorological Society 91, 363–376. doi:10.1175/2009BAMS2755.1.",
+          "https://www.ncei.noaa.gov/products/international-best-track-archive"
+        ],
+        [
+          "NOAA IBTrACS. Column definitions and technical documentation, September and April 2025. WMO wind periods and reporting agencies.",
+          "https://www.ncei.noaa.gov/sites/default/files/2025-09/IBTrACS_v04r01_column_documentation.pdf",
+          "https://www.ncei.noaa.gov/sites/default/files/2025-04/IBTrACS_version4r01_Technical_Details.pdf"
+        ],
+        [
+          "NOAA. Hurricanes, wind speed units and preparedness.",
+          "https://www.noaa.gov/education/resource-collections/weather-atmosphere/hurricanes",
+          "https://www.weather.gov/epz/wxcalc_windconvert",
+          "https://www.weather.gov/safety/hurricane"
+        ],
+        [
+          "GeographicLib. Geodesic distances and bearings on WGS84.",
+          "https://geographiclib.sourceforge.io/html/python/geodesics.html"
+        ]
+      ]
+    },
+    {
+      "id": [
+        96901,
+        97500
+      ],
+      "sources": [
+        [
+          "Marcel Overdijk and F1DB contributors. F1DB v2026.23.0, CC BY 4.0. Selected 1990–2025 Grand Prix results, starting grids, circuit data and fastest laps. Adapted, translated and analysed independently.",
+          "https://github.com/f1db/f1db/releases/tag/v2026.23.0",
+          "https://github.com/f1db/f1db/graphs/contributors",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "F1DB v2026.23.0. Archive files used for cross-checking.",
+          "https://github.com/f1db/f1db/releases/download/v2026.23.0/f1db-csv.zip",
+          "https://github.com/f1db/f1db/releases/download/v2026.23.0/f1db-json-single.zip"
+        ]
+      ]
+    },
+    {
+      "id": [
+        97501,
+        98000
+      ],
+      "sources": [
+        [
+          "GeoNames. allCountries, LTHSE. CC BY 4.0. Selected names, positions and time zones, with localized labels, calculated daylight and sight line examples.",
+          "https://download.geonames.org/export/dump/",
+          "https://www.geonames.org/export/codes.html",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "US Naval Observatory. Definitions of rise, set, twilight, altitude and azimuth.",
+          "https://aa.usno.navy.mil/faq/RST_defs",
+          "https://aa.usno.navy.mil/faq/alt_az"
+        ],
+        [
+          "PyEphem 4.2.1 and Skyfield 1.55 with JPL DE440s. Solar geometry, independent verification. Time zone data IANA 2026c.",
+          "https://rhodesmill.org/pyephem/quick.html",
+          "https://rhodesmill.org/skyfield/positions.html",
+          "https://ssd.jpl.nasa.gov/planets/eph_export.html",
+          "https://www.iana.org/time-zones"
+        ],
+        [
+          "NASA GSFC. Distance to the horizon. Geometric spherical model.",
+          "https://pwg.gsfc.nasa.gov/stargaze/Shorizon.htm"
+        ],
+        [
+          "NOAA Ocean Service. Lighthouses.",
+          "https://oceanservice.noaa.gov/facts/lighthouse.html"
+        ],
+        [
+          "Edmund Optics. Understanding focal length and field of view.",
+          "https://www.edmundoptics.com/knowledge-center/application-notes/imaging/understanding-focal-length-and-field-of-view/"
+        ],
+        [
+          "NASA Science and American Astronomical Society. Solar viewing safety.",
+          "https://science.nasa.gov/eclipses/safety/",
+          "https://eclipse.aas.org/eye-safety"
+        ]
+      ]
     }
   ]
 }
