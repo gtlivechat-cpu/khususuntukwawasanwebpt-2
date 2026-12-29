@@ -1,6 +1,6 @@
 {
   "volume": 2,
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "info": {
     "id": "Seleksi, perhitungan dan adaptasi lima bahasa. Sumber setiap artikel tercantum dalam bagian metode. Format paket berupa JSON berisi data zlib dalam Base64.",
     "en": "Selection, calculations and adaptation in five languages. Each article cites its sources in the methods section. The packages are JSON containing Base64-encoded zlib data.",
@@ -681,6 +681,51 @@
           "https://data.sbb.ch/explore/dataset/passagierfrequenz/information/",
           "https://data.sbb.ch/api/explore/v2.1/catalog/datasets/passagierfrequenz/exports/csv",
           "https://data.sbb.ch/page/licence"
+        ]
+      ]
+    },
+    {
+      "id": [
+        86001,
+        87500
+      ],
+      "sources": [
+        [
+          "OpenFootball football.json, 2010/11–2025/26. Match reports for complete domestic double round-robin schedules with both full- and half-time scores. Selected home and away pairs, editorial name matching and new calculations. CC0 1.0.",
+          "https://github.com/openfootball/football.json",
+          "https://github.com/openfootball/football.json/blob/master/LICENSE.md",
+          "https://creativecommons.org/publicdomain/zero/1.0/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        87501,
+        89000
+      ],
+      "sources": [
+        [
+          "NASA JPL, Solar System Dynamics. DE440s ephemeris. Mars, Jupiter and Saturn system barycentres for angular estimates.",
+          "https://ssd.jpl.nasa.gov/planets/eph_export.html",
+          "https://ssd.jpl.nasa.gov/astro_par.html"
+        ],
+        [
+          "US Naval Observatory, definitions of astronomical twilight.",
+          "https://aa.usno.navy.mil/faq/RST_defs"
+        ],
+        [
+          "Skyfield 1.55. WGS84, apparent positions without atmospheric refraction. PyEphem 4.2.1 used for independent altitude and azimuth checks.",
+          "https://rhodesmill.org/skyfield/positions.html",
+          "https://rhodesmill.org/pyephem/quick.html"
+        ],
+        [
+          "GeoNames cities15000, CC BY 4.0. Selection and adaptation of place names, coordinates and time zones for new calculations.",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "IANA time zone database 2026c, offsets projected for the dates in question.",
+          "https://www.iana.org/time-zones"
         ]
       ]
     }
