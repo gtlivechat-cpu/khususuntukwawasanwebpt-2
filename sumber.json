@@ -797,6 +797,179 @@
           "https://www.iana.org/time-zones"
         ]
       ]
+    },
+    {
+      "id": [
+        92001,
+        92300
+      ],
+      "sources": [
+        [
+          "NOAA National Centers for Environmental Information. US Climate Normals 1991–2020, monthly multivariate station files v1.0.1, April 2023 release. Public climate data. Local comparisons, conversions and derived indicators by the editors.",
+          "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/archive/",
+          "https://www.ncei.noaa.gov/products/land-based-station/us-climate-normals"
+        ],
+        [
+          "NOAA NCEI. Monthly data documentation, flags, thresholds and units.",
+          "https://www.ncei.noaa.gov/data/normals-monthly/1991-2020/doc/Normals_MLY_Documentation_1991-2020.pdf"
+        ],
+        [
+          "National Weather Service. Snowfall and snow depth.",
+          "https://www.weather.gov/gsp/snow"
+        ]
+      ]
+    },
+    {
+      "id": [
+        92301,
+        92500
+      ],
+      "sources": [
+        [
+          "NOAA CO-OPS, accepted tidal datums for the 1983–2001 epoch, metadata API, metric station data. Compare the seven digit station number. Calculations, relative levels, drawings and comparisons by the editors.",
+          "https://api.tidesandcurrents.noaa.gov/mdapi/prod/",
+          "https://api.tidesandcurrents.noaa.gov/mdapi/prod/webapi/stations.json?type=waterlevels"
+        ],
+        [
+          "NOAA Tides and Currents. Definitions of tidal datums, epochs and mean ranges.",
+          "https://tidesandcurrents.noaa.gov/datum_options.html",
+          "https://tidesandcurrents.noaa.gov/glossary.html"
+        ],
+        [
+          "NOAA Ocean Service. Tides and water levels.",
+          "https://oceanservice.noaa.gov/education/tutorial_tides/welcome.html",
+          "https://oceanservice.noaa.gov/facts/tides.html"
+        ],
+        [
+          "GeographicLib, geodesic distances on WGS84.",
+          "https://geographiclib.sourceforge.io/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        92501,
+        93100
+      ],
+      "sources": [
+        [
+          "Natural Earth. Rivers, lake centerlines, scale 1:10 million. Public domain. Selected features of class River, individual line parts, simplified representations and measurements.",
+          "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/",
+          "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_rivers_lake_centerlines.zip",
+          "https://www.naturalearthdata.com/about/terms-of-use/"
+        ],
+        [
+          "GeoNames, cities15000, CC BY 4.0. Reference names and coordinates, spelling normalized in selected cases, distances computed independently.",
+          "https://download.geonames.org/export/dump/",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "Geodesic measurements using the WGS84 ellipsoid, PROJ and GeographicLib.",
+          "https://proj.org/en/stable/geodesic.html",
+          "https://geographiclib.sourceforge.io/html/python/geodesics.html"
+        ]
+      ]
+    },
+    {
+      "id": [
+        93101,
+        93200
+      ],
+      "sources": [
+        [
+          "US Environmental Protection Agency. ENERGY STAR Certified Dehumidifiers, data identifier mgiu-hu4z. Ratings accessed on 28 December 2026. Compare unique ID, brand, model and date. Calculations and illustrative scenarios by the editors.",
+          "https://data.energystar.gov/d/mgiu-hu4z",
+          "https://data.energystar.gov/api/views/mgiu-hu4z",
+          "https://data.energystar.gov/resource/mgiu-hu4z.csv"
+        ],
+        [
+          "ENERGY STAR product information, Dehumidifiers.",
+          "https://www.energystar.gov/products/dehumidifiers"
+        ],
+        [
+          "NIST. SI Units, volume and unit conversions.",
+          "https://www.nist.gov/pml/owm/si-units-volume",
+          "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+        ],
+        [
+          "US National Weather Service. Dew point and relative humidity.",
+          "https://www.weather.gov/arx/why_dewpoint_vs_humidity"
+        ]
+      ]
+    },
+    {
+      "id": [
+        93201,
+        93400
+      ],
+      "sources": [
+        [
+          "US Environmental Protection Agency. ENERGY STAR Certified Ventilating Fans, data identifier 8dv7-nngq. Ratings accessed on 28 December 2026. Compare unique ID, brand, model and date. Calculations and illustrative scenarios by the editors.",
+          "https://data.energystar.gov/d/8dv7-nngq",
+          "https://data.energystar.gov/api/views/8dv7-nngq",
+          "https://data.energystar.gov/resource/8dv7-nngq.csv"
+        ],
+        [
+          "ENERGY STAR product information, Ventilating Fans.",
+          "https://www.energystar.gov/products/ventilation_fans"
+        ],
+        [
+          "NIST. SI Units, volume and unit conversions.",
+          "https://www.nist.gov/pml/owm/si-units-volume",
+          "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+        ],
+        [
+          "Home Ventilating Institute. Bathroom ventilation.",
+          "https://www.hvi.org/resources/publications/bathroom-ventilation/"
+        ]
+      ]
+    },
+    {
+      "id": [
+        93401,
+        93500
+      ],
+      "sources": [
+        [
+          "US Environmental Protection Agency. ENERGY STAR Certified Residential Freezers, data identifier 8t9c-g3tn. Ratings accessed on 28 December 2026. Compare unique ID, brand, model and date. Calculations and illustrative scenarios by the editors.",
+          "https://data.energystar.gov/d/8t9c-g3tn",
+          "https://data.energystar.gov/api/views/8t9c-g3tn",
+          "https://data.energystar.gov/resource/8t9c-g3tn.csv"
+        ],
+        [
+          "ENERGY STAR product information, Residential Freezers.",
+          "https://www.energystar.gov/products/freezers"
+        ],
+        [
+          "NIST. SI Units, volume and unit conversions.",
+          "https://www.nist.gov/pml/owm/si-units-volume",
+          "https://www.nist.gov/pml/special-publication-811/nist-guide-si-appendix-b-conversion-factors/nist-guide-si-appendix-b8"
+        ]
+      ]
+    },
+    {
+      "id": [
+        93501,
+        95000
+      ],
+      "sources": [
+        [
+          "GeoNames. allCountries, PRK, GDN and RESN, CC BY 4.0. Selected named map records with dates and location identifiers. Some names adapted for language. Independent distances to cell centres.",
+          "https://download.geonames.org/export/dump/",
+          "https://www.geonames.org/export/codes.html",
+          "https://creativecommons.org/licenses/by/4.0/"
+        ],
+        [
+          "Climatic Research Unit, University of East Anglia. CRU TS 4.09, Jan 1991 to Dec 2020, tmn, tmx, tmp, pre and source coverage. Harris et al. (2020), doi:10.1038/s41597-020-0453-3. Derived climate data in the referenced records are available in full in this volume under ODbL v1.0.",
+          "https://crudata.uea.ac.uk/cru/data/hrg/cru_ts_4.09/",
+          "https://crudata.uea.ac.uk/cru/data/hrg/",
+          "https://opendatacommons.org/licenses/odbl/1-0/"
+        ],
+        [
+          "GeographicLib. Calculation of distances on the WGS84 ellipsoid.",
+          "https://geographiclib.sourceforge.io/html/python/geodesics.html"
+        ]
+      ]
     }
   ]
 }
